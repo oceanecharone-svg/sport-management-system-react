@@ -18,7 +18,7 @@ export const Sports= [
     {id:1,  name:'FootBall', description: 'FootBall', individual: false},
     {id:2,  name:'BasketBall', description:'BasketBall', individual: false},
     {id:3,  name:'Tennis', description:'Tennis', individual: true},
-    {id:1,  name:'Swimming', description: 'Swimming', individual: true},
+    {id:4,  name:'Swimming', description: 'Swimming', individual: false},
 ]
    
 
@@ -26,12 +26,12 @@ export const Users= [
     {id:1,  name:'John Doe', role:'Administration', language:'English', password:'password123', defaultTheme: 'light'},
     {id:1,  name:'Jane Smith', role:'Student', language:'French', password:'password456',  defaultTheme: 'dark'},
     {id:1,  name:'Alice Johnson', role:'Coach', language:'English', password:'password789',  defaultTheme: 'light'},
-    {id:1,  name:'Ndome Messia', role:'Student', language:'English', password:'password321',  defaultTheme: 'dark'},
+    {id:1,  name:'Bob Brown', role:'Student', language:'English', password:'password321',  defaultTheme: 'dark'},
    ]
 
    export const athletes= [
-    {id:1,  name:'John Doe', gender:'Male', age:'30', levelID:'3', specialityID: '1', enrolledSports:[]},
-    {id:1,  name:'Jane Smith', role:'Student', language:'French', password:'password456',  defaultTheme: 'dark'},
-    {id:1,  name:'Alice Johnson', role:'Coach', language:'English', password:'password789',  defaultTheme: 'light'},
-    {id:1,  name:'Ndome Messia', role:'Student', language:'English', password:'password321',  defaultTheme: 'dark'},
+    {id:1,  name:'John Doe', gender:'Male', age:'30', levelID:3, specialityID: '1', enrolledSports:[1,2]},
+    {id:2,  name:'Serena Williams', gender:'Female', age:'28', levelID:3,  specialityID:1,enrolledSports:[3]},
+    {id:3,  name:'Usain Bolt', gender:'Male', age:'32', levelID:3,  specialityID:1,enrolledSports:[4]},
+    {id:4,  name:'Cristiano Ronaldo', gender:'Male', age:'35', levelID:3,  specialityID:1,enrolledSports:[1]},
    ]
